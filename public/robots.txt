@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://basavarajyhofficial.github.io/sitemap.xml
